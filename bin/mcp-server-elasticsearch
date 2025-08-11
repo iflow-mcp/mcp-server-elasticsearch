@@ -1,0 +1,16 @@
+#!/usr/bin/env node
+
+const { spawn } = require('child_process');
+const path = require('path');
+
+// 获取 Rust 二进制文件的路径
+const binaryPath = path.join(__dirname, '..', 'target', 'release', 'elasticsearch-core-mcp-server');
+
+// 启动 Rust 程序并传递所有参数
+const child = spawn(binaryPath, process.argv.slice(2), {
+  stdio: 'inherit'
+});
+
+child.on('exit', (code) => {
+  process.exit(code);
+});

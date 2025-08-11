@@ -1,0 +1,21 @@
+{
+  "name": "@iflow-mcp/mcp-server-elasticsearch",
+  "version": "0.4.5",
+  "description": "MCP server for core Elasticsearch features",
+  "main": "index.js",
+  "bin": {
+    "mcp-server-elasticsearch": "./bin/mcp-server-elasticsearch"
+  },
+  "scripts": {
+    "build": "cargo build --release",
+    "start": "cargo run --release"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iflow-mcp/mcp-server-elasticsearch.git"
+  },
+  "keywords": ["mcp", "elasticsearch", "model-context-protocol"],
+  "author": "Elastic.co",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://github.com/iflow-mcp/mcp-server-elasticsearch"
+}
